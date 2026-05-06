@@ -13,6 +13,7 @@ Pre-Kickstarter. Hardware and firmware under active development.
 | Language | Repo | Status |
 |---|---|---|
 | Python | [`openclawbutton-py`](https://github.com/egghead-labs/openclawbutton-py) | Alpha — `0.1.0` shipped, parsers + scanner + sinks |
+| **C++ / Arduino (ESP32)** | [`openclawbutton-esp32`](https://github.com/egghead-labs/openclawbutton-esp32) | **Alpha** — PlatformIO firmware for ESP32-C3, MQTT + HTTP webhook |
 | TypeScript / Node | `openclawbutton-js` | Planned |
 | Swift | `openclawbutton-swift` | Planned |
 | Kotlin | `openclawbutton-kt` | Planned |
